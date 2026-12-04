@@ -1,87 +1,129 @@
 {
-  "updatedAt": "2026-12-04T14:03:46.468Z",
-  "baidu": [
+  "updatedAt": "2026-12-04T22:06:31.250Z",
+  "sina": [
     {
-      "title": "钟睒睒捐100亿元股份建钱塘大学",
-      "url": "https://www.baidu.com/s?wd=%E9%92%9F%E7%9D%92%E7%9D%92%E6%8D%90100%E4%BA%BF%E5%85%83%E8%82%A1%E4%BB%BD%E5%BB%BA%E9%92%B1%E5%A1%98%E5%A4%A7%E5%AD%A6&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml"
     },
     {
-      "title": "河南洛阳降水预报图全黑",
-      "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E6%B4%9B%E9%98%B3%E9%99%8D%E6%B0%B4%E9%A2%84%E6%8A%A5%E5%9B%BE%E5%85%A8%E9%BB%91&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffk5248828.shtml"
+    },
+    {
+      "title": "OpenAI营收据报落后内部目标约20% 全球AI概念股遭抛售",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayyxq2047920.shtml"
+    },
+    {
+      "title": "日均质检28万单 抖音电商质检中心服务升级",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayurs2174213.shtml"
+    },
+    {
+      "title": "“蒸馏会带来长期问题”，朱文佳分享字节AI探索与思考",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayurq5425882.shtml"
+    },
+    {
+      "title": "机构：美国党派针对人工智能议题的分歧进一步扩大",
+      "url": "https://finance.sina.com.cn/world/2026-12-04/doc-inkayurq5396978.shtml"
+    },
+    {
+      "title": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayurs2112336.shtml"
+    },
+    {
+      "title": "对话AWS高管Andy Warfield：AI智能体如何重塑数据分析？",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayqiu2222431.shtml"
+    },
+    {
+      "title": "对话亚马逊云科技前沿AI科学与工程总监Sri Elaprolu：世界模型开发商开始尝试亚马逊自研芯片Trainium",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayqiq8719109.shtml"
+    },
+    {
+      "title": "YouTube考虑向雅虎等外部公司开放广告销售",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkayqim5182199.shtml"
+    }
+  ],
+  "baidu": [
+    {
+      "title": "中小学幼儿园全面设置公安机关护学岗",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%8A%A4%E5%AD%A6%E5%B2%97&sa=fyb_news&rsv_dl=fyb_news"
+    },
+    {
+      "title": "蔡天凤丈夫和继父听到裁决失声痛哭",
+      "url": "https://www.baidu.com/s?wd=%E8%94%A1%E5%A4%A9%E5%87%A4%E4%B8%88%E5%A4%AB%E5%92%8C%E7%BB%A7%E7%88%B6%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%A4%B1%E5%A3%B0%E7%97%9B%E5%93%AD&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
       "title": "从“世界工厂”到“方案提供者”",
       "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E2%80%9C%E4%B8%96%E7%95%8C%E5%B7%A5%E5%8E%82%E2%80%9D%E5%88%B0%E2%80%9C%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E8%80%85%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "中国游客接连失联 泰警方发保护措施",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E6%8E%A5%E8%BF%9E%E5%A4%B1%E8%81%94+%E6%B3%B0%E8%AD%A6%E6%96%B9%E5%8F%91%E4%BF%9D%E6%8A%A4%E6%8E%AA%E6%96%BD&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "老外吃中餐吃成了“老内”",
+      "url": "https://www.baidu.com/s?wd=%E8%80%81%E5%A4%96%E5%90%83%E4%B8%AD%E9%A4%90%E5%90%83%E6%88%90%E4%BA%86%E2%80%9C%E8%80%81%E5%86%85%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "吴彦祖回应2年前晒贾玲合影没修图",
-      "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%BD%A6%E7%A5%96%E5%9B%9E%E5%BA%942%E5%B9%B4%E5%89%8D%E6%99%92%E8%B4%BE%E7%8E%B2%E5%90%88%E5%BD%B1%E6%B2%A1%E4%BF%AE%E5%9B%BE&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "明星火锅店贤合庄成失信被执行人",
+      "url": "https://www.baidu.com/s?wd=%E6%98%8E%E6%98%9F%E7%81%AB%E9%94%85%E5%BA%97%E8%B4%A4%E5%90%88%E5%BA%84%E6%88%90%E5%A4%B1%E4%BF%A1%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "歼-10旱地拔葱太帅了",
-      "url": "https://www.baidu.com/s?wd=%E6%AD%BC-10%E6%97%B1%E5%9C%B0%E6%8B%94%E8%91%B1%E5%A4%AA%E5%B8%85%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "双枪机器人出枪",
+      "url": "https://www.baidu.com/s?wd=%E5%8F%8C%E6%9E%AA%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E6%9E%AA&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
       "title": "未来10年 孩子要往这些方向培养",
       "url": "https://www.baidu.com/s?wd=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "十几元的苹果糖成冬日新晋顶流",
-      "url": "https://www.baidu.com/s?wd=%E5%8D%81%E5%87%A0%E5%85%83%E7%9A%84%E8%8B%B9%E6%9E%9C%E7%B3%96%E6%88%90%E5%86%AC%E6%97%A5%E6%96%B0%E6%99%8B%E9%A1%B6%E6%B5%81&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "一到睡前就忍不住想吃东西怎么办",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%88%B0%E7%9D%A1%E5%89%8D%E5%B0%B1%E5%BF%8D%E4%B8%8D%E4%BD%8F%E6%83%B3%E5%90%83%E4%B8%9C%E8%A5%BF%E6%80%8E%E4%B9%88%E5%8A%9E&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "俄罗斯一处核中心发生严重意外",
-      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E5%A4%84%E6%A0%B8%E4%B8%AD%E5%BF%83%E5%8F%91%E7%94%9F%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "当年的“非主流”都长成了“好汉”",
+      "url": "https://www.baidu.com/s?wd=%E5%BD%93%E5%B9%B4%E7%9A%84%E2%80%9C%E9%9D%9E%E4%B8%BB%E6%B5%81%E2%80%9D%E9%83%BD%E9%95%BF%E6%88%90%E4%BA%86%E2%80%9C%E5%A5%BD%E6%B1%89%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "游泳运动员为啥要戴两个泳帽",
-      "url": "https://www.baidu.com/s?wd=%E6%B8%B8%E6%B3%B3%E8%BF%90%E5%8A%A8%E5%91%98%E4%B8%BA%E5%95%A5%E8%A6%81%E6%88%B4%E4%B8%A4%E4%B8%AA%E6%B3%B3%E5%B8%BD&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "《没那么简单》版税16年前就入账6060万",
+      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news"
     }
   ],
   "bilibili": [
     {
-      "title": "用抽纸盒做的遥控船，把自己逗乐了",
-      "url": "https://b23.tv/BV1GEkrz8EJo"
+      "title": "《原神》7.3版本PV：「她所眷爱的世界」",
+      "url": "https://b23.tv/BV1eTkxzQEo7"
     },
     {
-      "title": "【105分钟/MC大电影】在一个区块生存3000天后，它变成了....",
-      "url": "https://b23.tv/BV1XTk2zGEL3"
+      "title": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
+      "url": "https://b23.tv/BV1mVkyz8EvQ"
     },
     {
-      "title": "买瓜剧组的日常",
-      "url": "https://b23.tv/BV1czkzzMEip"
+      "title": "《神界》狱告",
+      "url": "https://b23.tv/BV1zcktzeED2"
     },
     {
       "title": "【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】",
       "url": "https://b23.tv/BV1zukCz5EBX"
     },
     {
+      "title": "用抽纸盒做的遥控船，把自己逗乐了",
+      "url": "https://b23.tv/BV1GEkrz8EJo"
+    },
+    {
+      "title": "“绝境之下，放手一搏方有一线生机.”【M3-降调】【龙场悟道の小曲】",
+      "url": "https://b23.tv/BV1EJ1ez4E5G"
+    },
+    {
+      "title": "【105分钟/MC大电影】在一个区块生存3000天后，它变成了....",
+      "url": "https://b23.tv/BV1XTk2zGEL3"
+    },
+    {
+      "title": "全球怎么同时陷入国债危机了？",
+      "url": "https://b23.tv/BV1SVkHzwEPF"
+    },
+    {
+      "title": "【婚礼TV】不是！你真的懂结婚吗？？？",
+      "url": "https://b23.tv/BV1nbkWzfEZ9"
+    },
+    {
       "title": "觉醒了前世记忆",
       "url": "https://b23.tv/BV1hJ1vzjEs9"
-    },
-    {
-      "title": "【三国杀】魔曹植武将PV：何虑人世难知我，霄归再作白马篇！",
-      "url": "https://b23.tv/BV1Up1vzVExp"
-    },
-    {
-      "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
-      "url": "https://b23.tv/BV1gYkpzME33"
-    },
-    {
-      "title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
-      "url": "https://b23.tv/BV1FR1azREux"
-    },
-    {
-      "title": "回声谷Echoranch：智能机器人带来末日，那人类应该……",
-      "url": "https://b23.tv/BV13pkrzoEdU"
-    },
-    {
-      "title": "【去你的岛】我们总会和好的",
-      "url": "https://b23.tv/BV18R1YzCEjA"
     }
   ],
   "weibo": [
@@ -90,7 +132,7 @@
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "suk说白小纯青稚让PEL吃上大蛋糕了",
+      "title": "特斯拉FSD付费租赁体验",
       "url": "https://weibo.com/hot/undefined"
     },
     {
@@ -98,31 +140,31 @@
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "suk直播",
+      "title": "抖音商城年终狂欢季好券超省心",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "发明这样吃苹果的简直天才",
+      "title": "唐嫣新剧一个月房贷还八万",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "非农",
+      "title": "肖战喜欢孙燕姿整整21年",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "沈腾王鹤棣合体狂炫无穷早餐蛋",
+      "title": "网友找芒果tv退会员费",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "一诺回应休息",
+      "title": "非农 美联储",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "加油加满和加200元有什么区别",
+      "title": "张佳宁高龄产妇",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "肖战给孙燕姿演唱会送花篮",
+      "title": "特斯拉6.4万FSD开推",
       "url": "https://weibo.com/hot/undefined"
     }
   ],
@@ -144,112 +186,70 @@
       "url": "https://www.toutiao.com/trending/7714512243525828644/"
     },
     {
-      "title": "马斯克为何要烧毁1000颗星链卫星",
-      "url": "https://www.toutiao.com/trending/7715391398828052022/"
+      "title": "意大利海边发现中国女留学生遗体",
+      "url": "https://www.toutiao.com/trending/7714861901365068339/"
     },
     {
-      "title": "我国自研天山军用发动机亮相",
-      "url": "https://www.toutiao.com/trending/7715070292347109417/"
+      "title": "误会大爷地铁偷拍两女子道歉",
+      "url": "https://www.toutiao.com/trending/7715302351736979978/"
     },
     {
-      "title": "泽连斯基宣布捷报自己人为何不买账",
-      "url": "https://www.toutiao.com/trending/7715401302087306771/"
-    },
-    {
-      "title": "义务教育免试就近入学全面落地",
-      "url": "https://www.toutiao.com/trending/7715288829477322779/"
+      "title": "中戏演员回应没法接600一天的戏",
+      "url": "https://www.toutiao.com/trending/7715285029358797362/"
     },
     {
       "title": "近百人抬1.5吨变压器上泰山",
       "url": "https://www.toutiao.com/trending/7715083478405120522/"
     },
     {
-      "title": "于东来称并不喜欢做胖东来",
-      "url": "https://www.toutiao.com/trending/7714299067232288810/"
+      "title": "金正恩结束访华挥手作别",
+      "url": "https://www.toutiao.com/trending/7715247411211537947/"
+    },
+    {
+      "title": "微信禁止账号多开",
+      "url": "https://www.toutiao.com/trending/7715028274376704522/"
     }
   ],
   "ithome": [
     {
-      "title": "仅限今日：京东每周送上门，悦鲜活鲜牛奶 950ml 大瓶 19.9 → 12.88 元省心发车",
-      "url": "https://lapin.ithome.com/html/digi/1037118.htm"
+      "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
+      "url": "/1/037/316.htm"
     },
     {
-      "title": "小米 × 原神全新联动官宣，预计为小米手环 11",
-      "url": "/1/037/285.htm"
+      "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
+      "url": "/1/037/315.htm"
     },
     {
-      "title": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
-      "url": "/1/037/284.htm"
+      "title": "国内航线燃油附加费今日起调整：800 公里以上涨 10 元，800 公里及以下不变",
+      "url": "/1/037/314.htm"
     },
     {
-      "title": "消息称奥迪中国持续调整人员：涉及研发、销售和公关等部门，知情人士称补偿方案为“N+4”",
-      "url": "/1/037/283.htm"
+      "title": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%",
+      "url": "/1/037/313.htm"
     },
     {
-      "title": "小米汽车：2200MPa 小米超强钢已在全系车型量产应用，2400MPa 在路上",
-      "url": "/1/037/282.htm"
+      "title": "下线商超 49 元 → 百亿补贴 17.8 元：旁氏米粹氨基酸泡泡洁面发车，老哥都说好",
+      "url": "https://lapin.ithome.com/html/digi/1037261.htm"
     },
     {
-      "title": "英伟达疑遭黑客入侵，INC Ransom 自称已窃取到 650GB 数据",
-      "url": "/1/037/281.htm"
+      "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件",
+      "url": "/1/037/312.htm"
     },
     {
-      "title": "SK 海力士放弃 450 亿美元 Solidigm 纽约建厂计划，美国出口许可谈判陷入僵局",
-      "url": "/1/037/280.htm"
+      "title": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
+      "url": "/1/037/311.htm"
     },
     {
-      "title": "飞牛 EVO Ultra 四 / 六盘位 NAS 发布：英特尔酷睿 Ultra X7 358H、万兆网口",
-      "url": "/1/037/279.htm"
+      "title": "2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市",
+      "url": "/1/037/310.htm"
     },
     {
-      "title": "93% 天然乳胶：网易严选乳胶枕 55.9 元平台补贴探底（官方定价 139 元）",
-      "url": "https://lapin.ithome.com/html/digi/1037278.htm"
+      "title": "税务部门明确：个人折价出售闲置物品无需缴纳个税",
+      "url": "/1/037/302.htm"
     },
     {
-      "title": "华为星跃折叠键盘上架：支持蓝牙 / 星闪多设备连接，1299 元",
-      "url": "/1/037/277.htm"
-    }
-  ],
-  "github": [
-    {
-      "title": "openclaw/openclaw: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "url": "https://github.com/openclaw/openclaw"
-    },
-    {
-      "title": "deepseek-ai/deepseek-harness: DeepSeek Harness: Everything is a Plugin.",
-      "url": "https://github.com/deepseek-ai/deepseek-harness"
-    },
-    {
-      "title": "multica-ai/andrej-karpathy-skills: A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-      "url": "https://github.com/multica-ai/andrej-karpathy-skills"
-    },
-    {
-      "title": "farion1231/cc-switch: A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "url": "https://github.com/farion1231/cc-switch"
-    },
-    {
-      "title": "anthropics/claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-      "url": "https://github.com/anthropics/claude-code"
-    },
-    {
-      "title": "Graphify-Labs/graphify: Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "url": "https://github.com/Graphify-Labs/graphify"
-    },
-    {
-      "title": "x1xhlol/system-prompts-and-models-of-ai-tools: FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
-      "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools"
-    },
-    {
-      "title": "openai/codex: Lightweight coding agent that runs in your terminal",
-      "url": "https://github.com/openai/codex"
-    },
-    {
-      "title": "VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "url": "https://github.com/VoltAgent/awesome-design-md"
-    },
-    {
-      "title": "google-gemini/gemini-cli: An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "url": "https://github.com/google-gemini/gemini-cli"
+      "title": "1996 年经典游戏《异形三部曲》重制版公布：2027 年登陆全平台，保留原版全部 30 个关卡",
+      "url": "/1/037/301.htm"
     }
   ],
   "huggingface": [
