@@ -1,213 +1,255 @@
 {
-  "updatedAt": "2026-12-12T11:44:31.606Z",
+  "updatedAt": "2026-12-13T04:03:48.802Z",
+  "sina": [
+    {
+      "title": "IDC：追觅扫地机前三季度欧洲第一，销额份额达35.8%",
+      "url": "https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfn4715765.shtml"
+    },
+    {
+      "title": "OpenAI，炸场！",
+      "url": "https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfi2294800.shtml"
+    },
+    {
+      "title": "领克900L上市邀请函被指“撞图”比亚迪大唐，网友调侃“宣发费各出一半”",
+      "url": "https://finance.sina.com.cn/tech/it/2026-12-13/doc-inkcycfr3725265.shtml"
+    },
+    {
+      "title": "OpenAI再出黎曼猜想与abc猜想新证明！连发12篇论文向数学皇冠发起总攻",
+      "url": "https://finance.sina.com.cn/roll/2026-12-13/doc-inkcxsrv3889557.shtml"
+    },
+    {
+      "title": "估值45亿，又一个芯片IPO要敲钟了",
+      "url": "https://finance.sina.com.cn/tech/it/2026-12-13/doc-inkcxsrs4859923.shtml"
+    },
+    {
+      "title": "“苹果糖”冲上热搜！新茶饮集体陷入网红爆款焦虑症？",
+      "url": "https://finance.sina.com.cn/tech/internet/2026-12-12/doc-inkcxsrv3877280.shtml"
+    },
+    {
+      "title": "消息称腾讯将取消晋升答辩，官方暂无回应",
+      "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwrei4276877.shtml"
+    },
+    {
+      "title": "Kimi与华为昇腾完成K3.1Pro超节点训推适配",
+      "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwkwc2886125.shtml"
+    },
+    {
+      "title": "纳米大片流水线桌面版上线：AI接手电脑，本地生成0费用",
+      "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwkwh5301386.shtml"
+    },
+    {
+      "title": "追觅回应旗下多家公司股权冻结：不等同于资产处置，不影响日常经营",
+      "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcwkwh5291945.shtml"
+    }
+  ],
   "baidu": [
     {
-      "title": "于公于私于情于理都不该堵",
-      "url": "https://www.baidu.com/s?wd=%E4%BA%8E%E5%85%AC%E4%BA%8E%E7%A7%81%E4%BA%8E%E6%83%85%E4%BA%8E%E7%90%86%E9%83%BD%E4%B8%8D%E8%AF%A5%E5%A0%B5&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "习近平离京赴迈阿密出席G20峰会",
+      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%A6%BB%E4%BA%AC%E8%B5%B4%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "打虎！卢小青被查",
-      "url": "https://www.baidu.com/s?wd=%E6%89%93%E8%99%8E%EF%BC%81%E5%8D%A2%E5%B0%8F%E9%9D%92%E8%A2%AB%E6%9F%A5&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "“如果有来生 还要帮中国人”",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%A6%82%E6%9E%9C%E6%9C%89%E6%9D%A5%E7%94%9F+%E8%BF%98%E8%A6%81%E5%B8%AE%E4%B8%AD%E5%9B%BD%E4%BA%BA%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "关于对外开放 有个新提法",
-      "url": "https://www.baidu.com/s?wd=%E5%85%B3%E4%BA%8E%E5%AF%B9%E5%A4%96%E5%BC%80%E6%94%BE+%E6%9C%89%E4%B8%AA%E6%96%B0%E6%8F%90%E6%B3%95&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "26万亿资金流向“六张网”",
+      "url": "https://www.baidu.com/s?wd=26%E4%B8%87%E4%BA%BF%E8%B5%84%E9%87%91%E6%B5%81%E5%90%91%E2%80%9C%E5%85%AD%E5%BC%A0%E7%BD%91%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "鱼生 肝吸虫",
-      "url": "https://www.baidu.com/s?wd=%E9%B1%BC%E7%94%9F+%E8%82%9D%E5%90%B8%E8%99%AB&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "“果然长得好看的都上交国家了”",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%9E%9C%E7%84%B6%E9%95%BF%E5%BE%97%E5%A5%BD%E7%9C%8B%E7%9A%84%E9%83%BD%E4%B8%8A%E4%BA%A4%E5%9B%BD%E5%AE%B6%E4%BA%86%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "暴雨暴雪来了 出门建议走企鹅步",
-      "url": "https://www.baidu.com/s?wd=%E6%9A%B4%E9%9B%A8%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86+%E5%87%BA%E9%97%A8%E5%BB%BA%E8%AE%AE%E8%B5%B0%E4%BC%81%E9%B9%85%E6%AD%A5&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "《狂徒末路》第一出品方为假国企",
+      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E7%8B%82%E5%BE%92%E6%9C%AB%E8%B7%AF%E3%80%8B%E7%AC%AC%E4%B8%80%E5%87%BA%E5%93%81%E6%96%B9%E4%B8%BA%E5%81%87%E5%9B%BD%E4%BC%81&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "一涨再涨 “牛肉自由”没了吗",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E6%B6%A8%E5%86%8D%E6%B6%A8+%E2%80%9C%E7%89%9B%E8%82%89%E8%87%AA%E7%94%B1%E2%80%9D%E6%B2%A1%E4%BA%86%E5%90%97&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "全球有记录最长寿老人离世 享年117岁",
+      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E6%9C%89%E8%AE%B0%E5%BD%95%E6%9C%80%E9%95%BF%E5%AF%BF%E8%80%81%E4%BA%BA%E7%A6%BB%E4%B8%96+%E4%BA%AB%E5%B9%B4117%E5%B2%81&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "塞尔维亚军工厂爆炸已致超1000人受伤",
-      "url": "https://www.baidu.com/s?wd=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E5%B7%B2%E8%87%B4%E8%B6%851000%E4%BA%BA%E5%8F%97%E4%BC%A4&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "南京全城默哀1分钟",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E5%85%A8%E5%9F%8E%E9%BB%98%E5%93%801%E5%88%86%E9%92%9F&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "甘肃省博“马踏飞燕”将被国博借走",
-      "url": "https://www.baidu.com/s?wd=%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E2%80%9C%E9%A9%AC%E8%B8%8F%E9%A3%9E%E7%87%95%E2%80%9D%E5%B0%86%E8%A2%AB%E5%9B%BD%E5%8D%9A%E5%80%9F%E8%B5%B0&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "白岩松谈“22亿巨贪”被执行死刑",
+      "url": "https://www.baidu.com/s?wd=%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%B0%88%E2%80%9C22%E4%BA%BF%E5%B7%A8%E8%B4%AA%E2%80%9D%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "全球走红的孤独小猴Punch去世",
-      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E8%B5%B0%E7%BA%A2%E7%9A%84%E5%AD%A4%E7%8B%AC%E5%B0%8F%E7%8C%B4Punch%E5%8E%BB%E4%B8%96&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "82岁任正非现身",
+      "url": "https://www.baidu.com/s?wd=82%E5%B2%81%E4%BB%BB%E6%AD%A3%E9%9D%9E%E7%8E%B0%E8%BA%AB&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "塞尔维亚军工厂爆炸：浓烟升腾",
-      "url": "https://www.baidu.com/s?wd=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%EF%BC%9A%E6%B5%93%E7%83%9F%E5%8D%87%E8%85%BE&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "A股重要调整明起实施",
+      "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD&sa=fyb_news&rsv_dl=fyb_news"
     }
   ],
   "bilibili": [
+    {
+      "title": "第十三个南京大屠杀死难者国家公祭日，请留一分钟",
+      "url": "https://b23.tv/BV1pTyAz3EHY"
+    },
+    {
+      "title": "只要800块的拯救者无极游戏平板？",
+      "url": "https://b23.tv/BV1E9C7zGE4x"
+    },
     {
       "title": "《白银之城》角色PV - 灰姑娘：灰烬的童话",
       "url": "https://b23.tv/BV11pCEzHEA2"
     },
     {
-      "title": "我用10000张卡纸，做星月夜",
-      "url": "https://b23.tv/BV1J8CtzBE6k"
-    },
-    {
-      "title": "【独家】《凡人修仙传之慕兰之战》第28集【总第204集】",
-      "url": "https://b23.tv/BV1fwCozJEgq"
-    },
-    {
-      "title": "12月12日12点！《流放之路：降临》1.0正式版永久免费",
-      "url": "https://b23.tv/BV1e6CjzwEiX"
-    },
-    {
-      "title": "搞笑小品之当人工智能有意识",
-      "url": "https://b23.tv/BV1wikUzwET7"
-    },
-    {
-      "title": "【家有神兽】大场面！我军战略空降行动！全流程夺取敌方机场，无人化装备，新型伞兵战车等多种当前沿武器装备轮番展示",
-      "url": "https://b23.tv/BV1wPyczvExm"
-    },
-    {
-      "title": "尸潮将至｜《喋血复仇2》首曝PV",
-      "url": "https://b23.tv/BV16PCiztEJM"
+      "title": "【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）",
+      "url": "https://b23.tv/BV1xsCaztEcb"
     },
     {
       "title": "《猫咪代码解析》",
       "url": "https://b23.tv/BV1AECxzTEbv"
     },
     {
-      "title": "不是武峰不给面子",
-      "url": "https://b23.tv/BV1iQCszdEWV"
+      "title": "尸潮将至｜《喋血复仇2》首曝PV",
+      "url": "https://b23.tv/BV16PCiztEJM"
     },
     {
-      "title": "【纪录片】守护解放西·传承季 第4集 角落的微痕",
-      "url": "https://b23.tv/BV1g6CWzLEQ3"
+      "title": "假如你一天只需要睡1分钟，会怎样？",
+      "url": "https://b23.tv/BV1RoCLzhEJT"
+    },
+    {
+      "title": "挑战从中国跑步绕地球一圈（一镜到底版）",
+      "url": "https://b23.tv/BV1g8yczmEAg"
+    },
+    {
+      "title": "大肥鱼适合做女朋友吗？（5）",
+      "url": "https://b23.tv/BV18fCpzVEma"
+    },
+    {
+      "title": "【战双帕弥什】「卡俄斯」角色PV | 众生为炬",
+      "url": "https://b23.tv/BV1k4Ctz6E5M"
     }
   ],
   "weibo": [
     {
-      "title": "六级",
+      "title": "南京大屠杀",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "截至11月底共追回医保基金312亿元",
+      "title": "今年国家公祭仪式没有幸存者到场",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "青知讲说人",
+      "title": "9图了解G20知识点",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "六级答案",
+      "title": "亲爱的热爱的豆瓣6.7分",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "六级作文 没看懂",
+      "title": "南京下半旗",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "白玉兰视帝预测",
+      "title": "这是今日的南京",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "国家电网将重新组织电工类招考",
+      "title": "国家公祭日",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "金价60多年来罕见大跌",
+      "title": "勇士vs骑士",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "塞尔维亚大爆炸瞬间被拍到",
+      "title": "坐飞机带充电宝要求再升级",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "六级作文",
+      "title": "王子璇吃瓜吃懵了",
       "url": "https://weibo.com/hot/undefined"
     }
   ],
   "toutiao": [
     {
-      "title": "女副部卢小青被查",
-      "url": "https://www.toutiao.com/trending/7716844462827343402/"
+      "title": "习近平离京赴美国出席G20峰会",
+      "url": "https://www.toutiao.com/trending/7717572153314561579/"
     },
     {
-      "title": "塞尔维亚首都郊区多次爆炸",
-      "url": "https://www.toutiao.com/trending/7718270749114662975/"
+      "title": "坐飞机带充电宝要求再升级",
+      "url": "https://www.toutiao.com/trending/7717961969135796260/"
     },
     {
-      "title": "定调2027 中国经济这样干",
-      "url": "https://www.toutiao.com/trending/7717872048001794586/"
+      "title": "把准六大问题 抓好明年经济",
+      "url": "https://www.toutiao.com/trending/7717892030701502505/"
     },
     {
-      "title": "国防科工局：坚决拥护党中央决定",
-      "url": "https://www.toutiao.com/trending/7718240628976206386/"
+      "title": "“南京大屠杀”正在日本消失",
+      "url": "https://www.toutiao.com/trending/7718267812493623338/"
     },
     {
-      "title": "山东三家企业与宰销濒死猪企业关联",
-      "url": "https://www.toutiao.com/trending/7718366079757763110/"
+      "title": "塞尔维亚全国哀悼三天",
+      "url": "https://www.toutiao.com/trending/7716844462827376170/"
     },
     {
-      "title": "甲亢哥中国行“史上最强闯中态度”",
-      "url": "https://www.toutiao.com/trending/7718334096983723530/"
+      "title": "中纪委回应一周打6虎",
+      "url": "https://www.toutiao.com/trending/7718394511973502502/"
     },
     {
-      "title": "6毛钱1小时的网吧成“避风港”",
-      "url": "https://www.toutiao.com/trending/7718231567072133682/"
+      "title": "南京为30余万遇难同胞下半旗",
+      "url": "https://www.toutiao.com/trending/7718594656652660234/"
     },
     {
-      "title": "网友晒雪景鹅毛大雪具象化了",
-      "url": "https://www.toutiao.com/trending/7718262348284723739/"
+      "title": "普京将以视频方式出席G20峰会",
+      "url": "https://www.toutiao.com/trending/7718598106829160987/"
     },
     {
-      "title": "直击多地降雪",
-      "url": "https://www.toutiao.com/trending/7717959996981641270/"
+      "title": "手机店老板为何不建议买新千元机",
+      "url": "https://www.toutiao.com/trending/7718138358811918858/"
     },
     {
-      "title": "雪落秦岭仿佛误入童话世界",
-      "url": "https://www.toutiao.com/trending/7717887512169070630/"
+      "title": "南京街头车辆停车鸣笛市民驻足默哀",
+      "url": "https://www.toutiao.com/trending/7715448767087903270/"
     }
   ],
   "ithome": [
     {
-      "title": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野",
-      "url": "/1/041/029.htm"
+      "title": "国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警",
+      "url": "/1/041/120.htm"
     },
     {
-      "title": "《堕落之主 2》2027 年 4 月 29 日发售，登陆 PC、PS5、Xbox 和任天堂 Switch 2",
-      "url": "/1/041/028.htm"
+      "title": "开发者成功为小米 YU7 汽车后排控制屏解锁 BL 锁，并获得 Root 权限",
+      "url": "/1/041/119.htm"
     },
     {
-      "title": "英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动",
-      "url": "/1/041/027.htm"
+      "title": "《EVE Online》游戏承认凭据外泄：账号没被盗，但玩家个人信息可能会被用于钓鱼",
+      "url": "/1/041/118.htm"
     },
     {
-      "title": "商务部约谈通用汽车等美国车企：就网联汽车安全法案表明立场，提醒不要做有损中美经贸关系稳定的事",
-      "url": "/1/041/026.htm"
+      "title": "凌华上线 Q970 主板 AmITX-NVL-WV，支持 \"Nova Lake S\" 处理器",
+      "url": "/1/041/117.htm"
     },
     {
-      "title": "皮薄多汁香脆可口：京东精选海南西州蜜 5 斤 19.9 元便宜包邮",
-      "url": "https://lapin.ithome.com/html/digi/1041025.htm"
+      "title": "业内人士称魅族手机用 Flyme 系统一直需要交钱",
+      "url": "/1/041/116.htm"
     },
     {
-      "title": "微星 MAG OLED 272QEX24 显示器开售：26.5 英寸 2K 240Hz，2299 元",
-      "url": "/1/041/024.htm"
+      "title": "OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI",
+      "url": "/1/041/115.htm"
     },
     {
-      "title": "工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破",
-      "url": "/1/041/023.htm"
+      "title": "惠普 EliteBook X Flip G3i 实机亮相：搭载 \"Genuine Intel(R) 0000\"",
+      "url": "/1/041/114.htm"
     },
     {
-      "title": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型",
-      "url": "/1/041/022.htm"
+      "title": "一次性补齐多项能力：华为 WATCH 5 推 HarmonyOS 7.0.0.112 升级，表端接挂微信来电等上线",
+      "url": "/1/041/113.htm"
     },
     {
-      "title": "微星 27 英寸 2K 白色显示器 MAG 274QRDW27 发售：275/360/500Hz 三模切换，售 1199 元",
-      "url": "/1/041/021.htm"
+      "title": "马斯克炮轰比尔 · 盖茨：花钱买正面报道",
+      "url": "/1/041/112.htm"
     },
     {
-      "title": "消费者需求疲软，闪迪下调 2027 年消费级 NAND 需求预期",
-      "url": "/1/041/020.htm"
+      "title": "RK R87HE 亮相：业界首款搭载英特尔智能语音助手的磁轴电竞键盘",
+      "url": "/1/041/111.htm"
     }
   ],
   "github": [
@@ -220,10 +262,6 @@
       "url": "https://github.com/openclaw/openclaw"
     },
     {
-      "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
-      "url": "https://github.com/mattpocock/skills"
-    },
-    {
       "title": "obra/superpowers: An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers"
     },
@@ -232,24 +270,28 @@
       "url": "https://github.com/affaan-m/ECC"
     },
     {
-      "title": "deepseek-ai/deepseek-harness: DeepSeek Harness: Everything is a Plugin.",
-      "url": "https://github.com/deepseek-ai/deepseek-harness"
-    },
-    {
       "title": "NousResearch/hermes-agent: The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent"
-    },
-    {
-      "title": "multica-ai/andrej-karpathy-skills: A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-      "url": "https://github.com/multica-ai/andrej-karpathy-skills"
     },
     {
       "title": "anomalyco/opencode: The open source coding agent.",
       "url": "https://github.com/anomalyco/opencode"
     },
     {
-      "title": "DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "url": "https://github.com/DietrichGebert/ponytail"
+      "title": "anthropics/skills: Public repository for Agent Skills",
+      "url": "https://github.com/anthropics/skills"
+    },
+    {
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "title": "anthropics/claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "url": "https://github.com/anthropics/claude-code"
+    },
+    {
+      "title": "x1xhlol/system-prompts-and-models-of-ai-tools: FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
+      "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools"
     }
   ],
   "huggingface": [
