@@ -1,83 +1,125 @@
 {
-  "updatedAt": "2026-12-19T05:37:24.352Z",
+  "updatedAt": "2026-12-19T11:40:32.697Z",
+  "sina": [
+    {
+      "title": "网易一员工因“泄露敏感信息至外部群聊”被通报开除，官方暂无回应",
+      "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkeshuw4212518.shtml"
+    },
+    {
+      "title": "尊界V800调查结果公布后，华为和余承东保持沉默，此前曾喊话“正义可能会迟到，但永远不会缺席”",
+      "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkeshur8788228.shtml"
+    },
+    {
+      "title": "奕境注册资本增至55亿元，首款车型奕境X9两个月交付量过万",
+      "url": "https://finance.sina.com.cn/china/gncj/2026-12-19/doc-inkesamq0242191.shtml"
+    },
+    {
+      "title": "蔚来车友家宴出现过期饮料，官方致歉：如果有任何不适可第一时间联系，会安排就医",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesamk5421365.shtml"
+    },
+    {
+      "title": "尊界V800刹车踏板支架断裂调查结果发布后，懂车帝测试负责人发声",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794976.shtml"
+    },
+    {
+      "title": "北京人形熊友军谈大模型冲击：不用焦虑被通吃，具身公司要做差异化",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794638.shtml"
+    },
+    {
+      "title": "熊友军回应具身寒冬论：不是寒冬，是投资人变理性了",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0791579.shtml"
+    },
+    {
+      "title": "北京人形熊友军：希望明年马拉松比赛，机器人能够自己跑完全程",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0785231.shtml"
+    },
+    {
+      "title": "地平线星空6P发布，余凯：单车DDR省500美元，给了车企“保供定心丸”",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerwcs0313570.shtml"
+    },
+    {
+      "title": "追觅科技确认退出2027 CES：原计划展示清洁类产品，协调困难取消",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerwev8900280.shtml"
+    }
+  ],
   "baidu": [
     {
-      "title": "“尊界V800事件”调查结果发布",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "日本约80人代表团明起访华",
+      "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E7%BA%A680%E4%BA%BA%E4%BB%A3%E8%A1%A8%E5%9B%A2%E6%98%8E%E8%B5%B7%E8%AE%BF%E5%8D%8E&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "四部门约谈哈尔滨市政府主要负责人",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "东北姑娘在杭州被冷哭",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E5%A7%91%E5%A8%98%E5%9C%A8%E6%9D%AD%E5%B7%9E%E8%A2%AB%E5%86%B7%E5%93%AD&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "端稳中国饭碗 我们有底气",
-      "url": "https://www.baidu.com/s?wd=%E7%AB%AF%E7%A8%B3%E4%B8%AD%E5%9B%BD%E9%A5%AD%E7%A2%97+%E6%88%91%E4%BB%AC%E6%9C%89%E5%BA%95%E6%B0%94&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "首艘首次首台！多领域硬核成果上新",
+      "url": "https://www.baidu.com/s?wd=%E9%A6%96%E8%89%98%E9%A6%96%E6%AC%A1%E9%A6%96%E5%8F%B0%EF%BC%81%E5%A4%9A%E9%A2%86%E5%9F%9F%E7%A1%AC%E6%A0%B8%E6%88%90%E6%9E%9C%E4%B8%8A%E6%96%B0&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "一天三顿热饭把德国女友逼疯",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "杭州断桥上站满了追雪的人",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E6%96%AD%E6%A1%A5%E4%B8%8A%E7%AB%99%E6%BB%A1%E4%BA%86%E8%BF%BD%E9%9B%AA%E7%9A%84%E4%BA%BA&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "特朗普：芯片是中国台湾制造的",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "朝鲜俄罗斯韩国同一天谴责日本",
+      "url": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%E4%BF%84%E7%BD%97%E6%96%AF%E9%9F%A9%E5%9B%BD%E5%90%8C%E4%B8%80%E5%A4%A9%E8%B0%B4%E8%B4%A3%E6%97%A5%E6%9C%AC&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "吉林：发生重大事故县委书记县长停职",
-      "url": "https://www.baidu.com/s?wd=%E5%90%89%E6%9E%97%EF%BC%9A%E5%8F%91%E7%94%9F%E9%87%8D%E5%A4%A7%E4%BA%8B%E6%95%85%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E5%8E%BF%E9%95%BF%E5%81%9C%E8%81%8C&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "男子嚼槟榔“割脸”后成立公益组织",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%9A%BC%E6%A7%9F%E6%A6%94%E2%80%9C%E5%89%B2%E8%84%B8%E2%80%9D%E5%90%8E%E6%88%90%E7%AB%8B%E5%85%AC%E7%9B%8A%E7%BB%84%E7%BB%87&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "人民日报评尊界事件",
-      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%B0%8A%E7%95%8C%E4%BA%8B%E4%BB%B6&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "吃茄子能去除“老人味”吗",
+      "url": "https://www.baidu.com/s?wd=%E5%90%83%E8%8C%84%E5%AD%90%E8%83%BD%E5%8E%BB%E9%99%A4%E2%80%9C%E8%80%81%E4%BA%BA%E5%91%B3%E2%80%9D%E5%90%97&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "刘德华结婚日期公开",
-      "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%E5%85%AC%E5%BC%80&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "考研英语",
+      "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "3元一条的差评拖垮60万小店",
-      "url": "https://www.baidu.com/s?wd=3%E5%85%83%E4%B8%80%E6%9D%A1%E7%9A%84%E5%B7%AE%E8%AF%84%E6%8B%96%E5%9E%AE60%E4%B8%87%E5%B0%8F%E5%BA%97&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "日本扩军备武威胁世界",
+      "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%89%A9%E5%86%9B%E5%A4%87%E6%AD%A6%E5%A8%81%E8%83%81%E4%B8%96%E7%95%8C&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "考研政治",
-      "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "中央巡查组要看材料 被告知领导不在",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E8%A6%81%E7%9C%8B%E6%9D%90%E6%96%99+%E8%A2%AB%E5%91%8A%E7%9F%A5%E9%A2%86%E5%AF%BC%E4%B8%8D%E5%9C%A8&sa=fyb_news&rsv_dl=fyb_news"
     }
   ],
   "bilibili": [
     {
-      "title": "《绝区零》耀嘉音EP | 十万次心跳",
-      "url": "https://b23.tv/BV1mSUez2Epe"
+      "title": "《叙世沙》首曝概念PV｜沙中世界",
+      "url": "https://b23.tv/BV1YmUKzLEyc"
     },
     {
-      "title": "《你看我像啥》",
-      "url": "https://b23.tv/BV1SzUaz1EgB"
-    },
-    {
-      "title": "“雨爱，但是冻雨”",
-      "url": "https://b23.tv/BV1kcUvzuEuW"
+      "title": "破个案子，真用得着这么大一座城吗？",
+      "url": "https://b23.tv/BV15bUazWE78"
     },
     {
       "title": "【独家】《凡人修仙传之慕兰之战》第29集【总第205集】",
       "url": "https://b23.tv/BV1GFUizfE5s"
     },
     {
+      "title": "大家好，我是m0NESY，今天我终于入驻B站啦！",
+      "url": "https://b23.tv/BV1wVUazeEgV"
+    },
+    {
+      "title": "《你看我像啥》",
+      "url": "https://b23.tv/BV1SzUaz1EgB"
+    },
+    {
       "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
       "url": "https://b23.tv/BV1cfUezrEzt"
     },
     {
-      "title": "国民舅舅想和我一起评车，这能行吗？",
-      "url": "https://b23.tv/BV1ZjU8zXEXi"
+      "title": "-30°C中俄边境，东北人vs俄罗斯人，没想到倒霉的是我...",
+      "url": "https://b23.tv/BV11RUezVEKJ"
     },
     {
-      "title": "金像奖得主苏杭携成家班，出任《逆水寒》特邀动作指导！",
-      "url": "https://b23.tv/BV1LSUYzZEMe"
+      "title": "《绝区零》耀嘉音EP | 十万次心跳",
+      "url": "https://b23.tv/BV1mSUez2Epe"
     },
     {
-      "title": "2026年的3D打印，进化成什么样了？",
-      "url": "https://b23.tv/BV1Y5UYzQErF"
-    },
-    {
-      "title": "一口气跳完2026年热门舞蹈！",
-      "url": "https://b23.tv/BV1sFUtzoErg"
+      "title": "《伪面庄园》小心他们的伪装。。",
+      "url": "https://b23.tv/BV1QjmSzhEZJ"
     },
     {
       "title": "【纪录片】守护解放西·传承季 第5集 青春“修正”时",
@@ -86,128 +128,128 @@
   ],
   "weibo": [
     {
-      "title": "刘德华公开结婚日期",
+      "title": "孩子偷拿12700元买手机家长退费遭拒",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "原来通勤真的会把人耗光",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "交出重农爱农强农优异答卷",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "原来你也是乐高玩家",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "考研英语一",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "考研英语一阅读",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "新聊斋",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "微博文化交流之夜红毯",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "奶奶床上铺了32层床单",
       "url": "https://weibo.com/hot/undefined"
     },
     {
       "title": "考研政治",
       "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "推动农业农村现代化迈出坚实步伐",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "考研政治徐涛发文",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "特朗普说芯片产自中国台湾",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "肖秀荣",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "尊界V800调查结果公布",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "青稚 PEL",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "世界第一例试管婴儿怎么样了",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "漫威提前上映从造势变埋雷",
-      "url": "https://weibo.com/hot/undefined"
     }
   ],
   "toutiao": [
     {
-      "title": "哈尔滨市政府主要负责人被约谈",
-      "url": "https://www.toutiao.com/trending/7720270365410344986/"
+      "title": "多地鼓励一周休2.5天",
+      "url": "https://www.toutiao.com/trending/7720214222348714003/"
     },
     {
-      "title": "尊界刹车踏板断裂原因公布",
-      "url": "https://www.toutiao.com/trending/7719835763316113434/"
+      "title": "千岛群岛7.0级地震为何没引发海啸",
+      "url": "https://www.toutiao.com/trending/7720942227035262483/"
     },
     {
-      "title": "2027年“三农”工作怎么干",
-      "url": "https://www.toutiao.com/trending/7719729215951732772/"
+      "title": "把基础筑牢 向农业强国迈进",
+      "url": "https://www.toutiao.com/trending/7719895802076479542/"
+    },
+    {
+      "title": "3元一条差评搞垮60万小店",
+      "url": "https://www.toutiao.com/trending/7720490001271783467/"
     },
     {
       "title": "吉林：发生重大事故县党政一把手停职",
       "url": "https://www.toutiao.com/trending/7720598236725346842/"
     },
     {
-      "title": "1块刹车踏板江淮汽车交了200亿学费",
-      "url": "https://www.toutiao.com/trending/7720874624900140580/"
+      "title": "出门遇到个一身班味儿的雪人",
+      "url": "https://www.toutiao.com/trending/7720110635471683647/"
     },
     {
-      "title": "护工月薪过万的背后",
-      "url": "https://www.toutiao.com/trending/7720612454320836106/"
+      "title": "被“趁热吃”毁掉的食管",
+      "url": "https://www.toutiao.com/trending/7720913079693393958/"
     },
     {
-      "title": "杜特尔特狱中哀叹：那可是我的女儿",
-      "url": "https://www.toutiao.com/trending/7720571529016364571/"
+      "title": "郭正亮：全世界都想跟中国互动",
+      "url": "https://www.toutiao.com/trending/7720938232036196874/"
     },
     {
-      "title": "人民日报评尊界事件",
-      "url": "https://www.toutiao.com/trending/7720160975017525284/"
+      "title": "社保最低缴费年限已满就不用缴费了吗",
+      "url": "https://www.toutiao.com/trending/7719786375876657714/"
     },
     {
-      "title": "女大学生泼咖啡 高校通报为何难服众",
-      "url": "https://www.toutiao.com/trending/7720602363777519158/"
-    },
-    {
-      "title": "石破茂嘲讽高市早苗又站最后一排",
-      "url": "https://www.toutiao.com/trending/7719725497021923382/"
+      "title": "特朗普涉台表态为何指向台地区领导人",
+      "url": "https://www.toutiao.com/trending/7720417858048475658/"
     }
   ],
   "ithome": [
     {
-      "title": "铁威马 F4-425 Pro 铝合金 NAS 新增“枪色”版本：搭 8GB RAM，空机无硬盘版本售 3799 元",
-      "url": "/1/044/485.htm"
+      "title": "随时结束：徐福记沙琪玛 768g 京东 19.9 → 9.9 元，全蛋液和面 & 不加一滴水",
+      "url": "https://lapin.ithome.com/html/digi/1044592.htm"
     },
     {
-      "title": "运动健身了解一下：奈雪低糖低卡电解质水 5 → 2.2 元官方清仓闭眼囤",
-      "url": "https://lapin.ithome.com/html/digi/1044484.htm"
+      "title": "总部设中国上海，世界人工智能合作组织进入实体化运行新阶段",
+      "url": "/1/044/591.htm"
     },
     {
-      "title": "OpenAI AI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管",
-      "url": "/1/044/483.htm"
+      "title": "微软收紧 Win11 驱动签名：2027 年下半年起须获 WHCP 认证",
+      "url": "/1/044/590.htm"
     },
     {
-      "title": "完美世界旗下“88 完美邮箱”产品与服务将于明年 1 月 18 日 24:00 起停止运营，用户需在限期前转移数据",
-      "url": "/1/044/482.htm"
+      "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
+      "url": "/1/044/589.htm"
     },
     {
-      "title": "OpenAI 携手 Etched 芯片，让 DeepSeek-V3.1 AI 解码速度最高提升 116%",
-      "url": "/1/044/481.htm"
+      "title": "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%",
+      "url": "/1/044/588.htm"
     },
     {
-      "title": "支持 AI Agent 管理网盘：夸克 SVIP 年末 8.5 元 / 月低过 11.11",
-      "url": "/1/044/467.htm"
+      "title": "拒绝 Cookie 只是走过场？OpenDingo 实测 42% 的网站仍追踪、近半在确认前就已启动",
+      "url": "/1/044/567.htm"
     },
     {
-      "title": "人均年薪 120 万英镑：Anthropic 英国 2025 年 103 个人干出 1.2 亿英镑薪酬，同比增 114.29%",
-      "url": "/1/044/448.htm"
+      "title": "虚拟偶像粉丝圈网暴背后：央视揭秘“网络开盒”黑产链条，涉案信息达 6 亿余组",
+      "url": "/1/044/564.htm"
     },
     {
-      "title": "天空之舞与微软 XBOX 扩大合作：《光环》将拍电影，《魔兽》将改编电视剧",
-      "url": "/1/044/447.htm"
+      "title": "神舟战神 S8 游戏本带回“i7-13700H + 16G + 500G + RTX 4060“规格，8399 元",
+      "url": "/1/044/549.htm"
     },
     {
-      "title": "早上喂鸡、跟马聊大事：Anthropic CEO 阿莫迪称 Claude AI 像金毛犬",
-      "url": "/1/044/437.htm"
+      "title": "Keep 3M 新雪丽暖绒棉服、软壳外套季末狂清：179 元吊牌 1 折温暖过冬",
+      "url": "https://lapin.ithome.com/html/digi/1044572.htm"
     },
     {
-      "title": "A 面硬 B 面更硬：京东京造 0 胶床垫 938 → 699 元保价 30 天，怎么睡都舒服",
-      "url": "https://lapin.ithome.com/html/digi/1044154.htm"
+      "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
+      "url": "/1/044/548.htm"
     }
   ],
   "github": [
