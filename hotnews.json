@@ -1,83 +1,125 @@
 {
-  "updatedAt": "2026-12-24T21:08:26.174Z",
-  "baidu": [
+  "updatedAt": "2026-12-25T01:36:11.917Z",
+  "sina": [
     {
-      "title": "国内机票价格大跳水",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%86%85%E6%9C%BA%E7%A5%A8%E4%BB%B7%E6%A0%BC%E5%A4%A7%E8%B7%B3%E6%B0%B4&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "曝字节跳动Seed吴永辉即将离职",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfhcac7503921.shtml"
     },
     {
-      "title": "中国小学生数量前10省份出炉",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%95%B0%E9%87%8F%E5%89%8D10%E7%9C%81%E4%BB%BD%E5%87%BA%E7%82%89&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "英伟达、SpaceX正式加入“前沿模型论坛”",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhcac7458417.shtml"
+    },
+    {
+      "title": "知情人士：吴永辉即将因“个人原因”离开字节跳动",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwuf7553690.shtml"
+    },
+    {
+      "title": "曝Anthropic狂扫亚洲850吨书 扫描后全部销毁",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtw7359143.shtml"
+    },
+    {
+      "title": "OPPO A7 Ultra发布：配备12000mAh大容量电池，售价3299元起",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffwtw7358197.shtml"
+    },
+    {
+      "title": "滞销书接连收到大批订单 出版界要求AI训练支付“合理价格”",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwuc6923254.shtml"
+    },
+    {
+      "title": "苹果股价走强，对AI硬件意味着什么？",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffwtq1167516.shtml"
+    },
+    {
+      "title": "OpenAI计划上市 900亿美元算力账单或将倒逼其行动",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkffsms1272880.shtml"
+    },
+    {
+      "title": "小鹏集团副董事长顾宏地减持200万股，套现1012万美元",
+      "url": "https://finance.sina.com.cn/roll/2026-12-24/doc-inkffsmy7420030.shtml"
+    },
+    {
+      "title": "大众点评辟谣“差评算法权重更高”：所有评价基础权重相同，遇“差评勒索”可报备",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsnf6968876.shtml"
+    }
+  ],
+  "baidu": [
+    {
+      "title": "医保缴费最低年限 男30年女25年",
+      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E6%9C%80%E4%BD%8E%E5%B9%B4%E9%99%90+%E7%94%B730%E5%B9%B4%E5%A5%B325%E5%B9%B4&sa=fyb_news&rsv_dl=fyb_news"
+    },
+    {
+      "title": "村支书被情人举报出轨生三胞胎",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E6%83%85%E4%BA%BA%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E4%B8%89%E8%83%9E%E8%83%8E&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
       "title": "1.6万亿增量市场来了",
       "url": "https://www.baidu.com/s?wd=1.6%E4%B8%87%E4%BA%BF%E5%A2%9E%E9%87%8F%E5%B8%82%E5%9C%BA%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "有些遗传病到50岁才会发作",
-      "url": "https://www.baidu.com/s?wd=%E6%9C%89%E4%BA%9B%E9%81%97%E4%BC%A0%E7%97%85%E5%88%B050%E5%B2%81%E6%89%8D%E4%BC%9A%E5%8F%91%E4%BD%9C&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "女子坐飞机看见空乘长相后泪崩",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%9D%90%E9%A3%9E%E6%9C%BA%E7%9C%8B%E8%A7%81%E7%A9%BA%E4%B9%98%E9%95%BF%E7%9B%B8%E5%90%8E%E6%B3%AA%E5%B4%A9&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "女子查出肺结节没在意两年后确诊肺癌",
-      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%9F%A5%E5%87%BA%E8%82%BA%E7%BB%93%E8%8A%82%E6%B2%A1%E5%9C%A8%E6%84%8F%E4%B8%A4%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "搞好股市也是捂好千家万户的钱袋子",
+      "url": "https://www.baidu.com/s?wd=%E6%90%9E%E5%A5%BD%E8%82%A1%E5%B8%82%E4%B9%9F%E6%98%AF%E6%8D%82%E5%A5%BD%E5%8D%83%E5%AE%B6%E4%B8%87%E6%88%B7%E7%9A%84%E9%92%B1%E8%A2%8B%E5%AD%90&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "一通电话救下全村27条人命",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E9%80%9A%E7%94%B5%E8%AF%9D%E6%95%91%E4%B8%8B%E5%85%A8%E6%9D%9127%E6%9D%A1%E4%BA%BA%E5%91%BD&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "台上孙悟空专心演出 台下空无一人",
+      "url": "https://www.baidu.com/s?wd=%E5%8F%B0%E4%B8%8A%E5%AD%99%E6%82%9F%E7%A9%BA%E4%B8%93%E5%BF%83%E6%BC%94%E5%87%BA+%E5%8F%B0%E4%B8%8B%E7%A9%BA%E6%97%A0%E4%B8%80%E4%BA%BA&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "2027年房地产怎么干？官方最新定调",
-      "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E6%88%BF%E5%9C%B0%E4%BA%A7%E6%80%8E%E4%B9%88%E5%B9%B2%EF%BC%9F%E5%AE%98%E6%96%B9%E6%9C%80%E6%96%B0%E5%AE%9A%E8%B0%83&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "蒙古国11个省遭遇“白灾”",
+      "url": "https://www.baidu.com/s?wd=%E8%92%99%E5%8F%A4%E5%9B%BD11%E4%B8%AA%E7%9C%81%E9%81%AD%E9%81%87%E2%80%9C%E7%99%BD%E7%81%BE%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "山东一新娘名为“主父洪静”",
-      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E4%B8%80%E6%96%B0%E5%A8%98%E5%90%8D%E4%B8%BA%E2%80%9C%E4%B8%BB%E7%88%B6%E6%B4%AA%E9%9D%99%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "老两口贷款买880万元保险后无力续保",
+      "url": "https://www.baidu.com/s?wd=%E8%80%81%E4%B8%A4%E5%8F%A3%E8%B4%B7%E6%AC%BE%E4%B9%B0880%E4%B8%87%E5%85%83%E4%BF%9D%E9%99%A9%E5%90%8E%E6%97%A0%E5%8A%9B%E7%BB%AD%E4%BF%9D&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "山姆199元控温羽绒马甲又卖爆了",
-      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E5%A7%86199%E5%85%83%E6%8E%A7%E6%B8%A9%E7%BE%BD%E7%BB%92%E9%A9%AC%E7%94%B2%E5%8F%88%E5%8D%96%E7%88%86%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "郭二娃被处极刑 纸面服刑难逃清算",
+      "url": "https://www.baidu.com/s?wd=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E5%A4%84%E6%9E%81%E5%88%91+%E7%BA%B8%E9%9D%A2%E6%9C%8D%E5%88%91%E9%9A%BE%E9%80%83%E6%B8%85%E7%AE%97&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "研究生过剩了吗",
-      "url": "https://www.baidu.com/s?wd=%E7%A0%94%E7%A9%B6%E7%94%9F%E8%BF%87%E5%89%A9%E4%BA%86%E5%90%97&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "俄罗斯宣布对日反制",
+      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E5%AE%A3%E5%B8%83%E5%AF%B9%E6%97%A5%E5%8F%8D%E5%88%B6&sa=fyb_news&rsv_dl=fyb_news"
     }
   ],
   "bilibili": [
     {
-      "title": "2027春晚小品《心病》- 烂梗篇",
-      "url": "https://b23.tv/BV1ZfSszkEgj"
-    },
-    {
       "title": "沈腾·斯内普与魁地奇比赛",
       "url": "https://b23.tv/BV1UnSxztE3B"
-    },
-    {
-      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
-      "url": "https://b23.tv/BV1cSUDzQEVo"
-    },
-    {
-      "title": "【纪录片】人生一串 第四季 08 扬名立万",
-      "url": "https://b23.tv/BV1VEUUzNERo"
     },
     {
       "title": "这个技艺不能失手，会它的只剩一个70岁老人",
       "url": "https://b23.tv/BV1uiSszbEDo"
     },
     {
-      "title": "搞政变为什么不能砍预算？【奇葩小国54】",
-      "url": "https://b23.tv/BV1cmUUzLEoY"
+      "title": "2027春晚小品《心病》- 烂梗篇",
+      "url": "https://b23.tv/BV1ZfSszkEgj"
     },
     {
-      "title": "《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行",
-      "url": "https://b23.tv/BV14kUrzvEGp"
+      "title": "【纪录片】人生一串 第四季 08 扬名立万",
+      "url": "https://b23.tv/BV1VEUUzNERo"
+    },
+    {
+      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
+      "url": "https://b23.tv/BV1cSUDzQEVo"
+    },
+    {
+      "title": "搞政变为什么不能砍预算？【奇葩小国54】",
+      "url": "https://b23.tv/BV1cmUUzLEoY"
     },
     {
       "title": "「玲珑心愿」特别纪念PV",
       "url": "https://b23.tv/BV11fUSzdEDQ"
     },
     {
-      "title": "消失这么久我去复活仓鼠店了",
-      "url": "https://b23.tv/BV13YUXz3EQh"
+      "title": "《假如你是一个破骨细胞》你身上有个细胞，专门啃老？",
+      "url": "https://b23.tv/BV1ypUSznEju"
+    },
+    {
+      "title": "【景区TV】滚啊！你们到底从哪来的啊！",
+      "url": "https://b23.tv/BV1ztSHzTEDM"
     },
     {
       "title": "【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】",
@@ -86,15 +128,23 @@
   ],
   "weibo": [
     {
-      "title": "PEL",
+      "title": "你跟你老公也没血脉关系",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "退休副总两次申请返岗被拒",
+      "title": "七旬老人贷款买880万保险无力续保",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "让世界看见我们的节日",
+      "title": "2026年这些纪录被刷新",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "王楚然星光大赏邀请函就是午餐肉",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "卫健局介入15岁少年做CT摔落后身亡",
       "url": "https://weibo.com/hot/undefined"
     },
     {
@@ -102,112 +152,104 @@
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "和父母同住免费的才是最贵的",
+      "title": "跨年前看喜夜3爆笑进入二赛段",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "金晨团队让她不要再提节目了",
+      "title": "美国孕妇吸毒后身体歪曲似丧尸",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "胡先煦李宛妲做客刘畊宏直播间",
+      "title": "酒局吃一半叫你去千万别去",
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "金靖生产后不让张凌赫探望自己",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "难怪女明星无论多瘦脸都是饱满的",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "吴永辉将离开字节跳动",
+      "title": "易立竞 青稚",
       "url": "https://weibo.com/hot/undefined"
     }
   ],
   "toutiao": [
     {
-      "title": "1.5厘米肺结节2年后确诊肺癌",
-      "url": "https://www.toutiao.com/trending/7722755426093121586/"
+      "title": "当地通报村支书被举报出轨生三胞胎",
+      "url": "https://www.toutiao.com/trending/7723010772116180534/"
     },
     {
-      "title": "特朗普对华芯片管控态度为何生变",
-      "url": "https://www.toutiao.com/trending/7722865940982926911/"
+      "title": "湖南韶山毛泽东广场将免费提供鲜花",
+      "url": "https://www.toutiao.com/trending/7722763920066314802/"
     },
     {
       "title": "2027年度载人航天飞行任务清单来了",
       "url": "https://www.toutiao.com/trending/7722353780305690643/"
     },
     {
-      "title": "官方成立工作组进驻娃哈哈下沙基地",
-      "url": "https://www.toutiao.com/trending/7722817707275456051/"
+      "title": "评论员：特朗普难阻中美贸易战升级",
+      "url": "https://www.toutiao.com/trending/7722809833552544282/"
     },
     {
-      "title": "结婚照走红女子回应容貌变化",
-      "url": "https://www.toutiao.com/trending/7722749475965436443/"
+      "title": "“青鸟”攻击吴克群跪迎老兵骨灰遭批",
+      "url": "https://www.toutiao.com/trending/7722315455238848554/"
     },
     {
-      "title": "邵永灵：中国对美反制牌远不止稀土",
-      "url": "https://www.toutiao.com/trending/7722869853081570835/"
+      "title": "普京：希望与乌克兰永久和平",
+      "url": "https://www.toutiao.com/trending/7722943393256817179/"
     },
     {
-      "title": "今年国内油价以下跌收官",
-      "url": "https://www.toutiao.com/trending/7722761928359022122/"
+      "title": "山东一新娘名为“主父洪静”",
+      "url": "https://www.toutiao.com/trending/7722686531043099162/"
     },
     {
-      "title": "明年养老金会怎么涨",
-      "url": "https://www.toutiao.com/trending/7722874245935533595/"
+      "title": "《道德经》何以被称为众经之首",
+      "url": "https://www.toutiao.com/trending/7722621492416200758/"
     },
     {
-      "title": "漠河-41℃是什么感觉",
-      "url": "https://www.toutiao.com/trending/7722742793383395890/"
+      "title": "52岁救援队队长救援时去世",
+      "url": "https://www.toutiao.com/trending/7722723585978548746/"
     },
     {
-      "title": "一级演员赵丽颖：乌龙没影响到自己",
-      "url": "https://www.toutiao.com/trending/7722737263347502642/"
+      "title": "联合国首次迎来女性掌舵人",
+      "url": "https://www.toutiao.com/trending/7722342530541797430/"
     }
   ],
   "ithome": [
     {
-      "title": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
-      "url": "/1/047/240.htm"
+      "title": "超 200 万散户已入局：券商狂推 AI 炒股，专家泼冷水称高频不等于高收益",
+      "url": "/1/047/285.htm"
     },
     {
-      "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
-      "url": "/1/047/239.htm"
+      "title": "全新 Pro Max 来了，vivo“耐用科技旗舰”官宣",
+      "url": "/1/047/278.htm"
     },
     {
-      "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
-      "url": "/1/047/238.htm"
+      "title": "Steam 喜加一：肉鸽射击游戏《CyberArena》转付费前免费领",
+      "url": "/1/047/277.htm"
     },
     {
-      "title": "买 4 盒送 12 盒：京东自营云南花香蓝莓 3.2 斤 64.9 元国补开启，低至 4 元 / 盒",
-      "url": "https://lapin.ithome.com/html/digi/1047208.htm"
+      "title": "Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头",
+      "url": "/1/047/275.htm"
     },
     {
-      "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
-      "url": "/1/047/237.htm"
+      "title": "原生竹浆 100 抽仅 0.79 元：斑布抽纸 23.9 元 30 包大促（京东自营 34 元）",
+      "url": "https://lapin.ithome.com/html/digi/1047274.htm"
     },
     {
-      "title": "联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能",
-      "url": "/1/047/236.htm"
+      "title": "马斯克圣诞放大招：原定 Grok 4.9 的强力 AI 模型，直接提前变 4.8",
+      "url": "/1/047/273.htm"
     },
     {
-      "title": "苹果 OLED 版 iPad Air 被曝明年上半年推出，京东方据称拿下 11 英寸订单",
-      "url": "/1/047/235.htm"
+      "title": "让世界首富马斯克连连点赞：太阳能成新能源主力，中国 2026 煤电占比将首次跌破 50%",
+      "url": "/1/047/272.htm"
     },
     {
-      "title": "用废塑料制作蛋白棒？MIT 用细菌将塑料废弃物转化为维生素和牛肉蛋白",
-      "url": "/1/047/234.htm"
+      "title": "曝黑客用智能体攻击或探测 51 个美国政府机构，还成功入侵国防供应商",
+      "url": "/1/047/271.htm"
     },
     {
-      "title": "摩托罗拉 Moto G88 手机曝光：骁龙 6 Gen 5 芯片、6.8 寸 144Hz 屏幕",
-      "url": "/1/047/233.htm"
+      "title": "曝字节跳动 Seed 基础研究负责人吴永辉将离职回美国硅谷：入职不到两年，曾是谷歌“17 年老将”",
+      "url": "/1/047/270.htm"
     },
     {
-      "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
-      "url": "/1/047/232.htm"
+      "title": "LG 预热旗下 2027 款智能电视全新 webOS 27 系统：聚合各大平台电视电影内容，预计 CES 2027 亮相",
+      "url": "/1/047/269.htm"
     }
   ],
   "github": [
@@ -218,10 +260,6 @@
     {
       "title": "openclaw/openclaw: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "url": "https://github.com/openclaw/openclaw"
-    },
-    {
-      "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
-      "url": "https://github.com/mattpocock/skills"
     },
     {
       "title": "obra/superpowers: An agentic skills framework & software development methodology that works.",
@@ -250,6 +288,10 @@
     {
       "title": "Graphify-Labs/graphify: Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "url": "https://github.com/Graphify-Labs/graphify"
+    },
+    {
+      "title": "farion1231/cc-switch: A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "url": "https://github.com/farion1231/cc-switch"
     }
   ],
   "huggingface": [
