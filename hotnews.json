@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T19:02:37.904Z",
+  "updatedAt": "2026-12-30T00:55:21.624Z",
   "sina": [
+    {
+      "title": "格力官宣：中国大陆在售冰箱享十年免费包修",
+      "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwiwn9403636.shtml"
+    },
+    {
+      "title": "“量产元年”之后，具身智能还要迈过几道关？",
+      "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwcqw1530761.shtml"
+    },
     {
       "title": "谷歌测试环境遭入侵 部分AI模型代码被窃取",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1118177.shtml"
@@ -32,103 +40,95 @@
     {
       "title": "都怪美国：内存价格不会大涨了 闪存明年开始往下跌",
       "url": "https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkfvhma5549421.shtml"
-    },
-    {
-      "title": "智平方发布并开源类脑具身大模型AlphaBrain 2.0",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvace5647518.shtml"
-    },
-    {
-      "title": "具身智能赛道再添新军，踏界 Tager Robotics 完成数千万元天使轮融资",
-      "url": "https://finance.sina.com.cn/tech/it/2026-12-29/doc-inkfvack1792363.shtml"
     }
   ],
   "baidu": [
     {
-      "title": "多家央国企股价跌入1元区 国资委出手",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%AE%B6%E5%A4%AE%E5%9B%BD%E4%BC%81%E8%82%A1%E4%BB%B7%E8%B7%8C%E5%85%A51%E5%85%83%E5%8C%BA+%E5%9B%BD%E8%B5%84%E5%A7%94%E5%87%BA%E6%89%8B&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "2027年汽车国补来了 燃油车出局",
+      "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E6%B1%BD%E8%BD%A6%E5%9B%BD%E8%A1%A5%E6%9D%A5%E4%BA%86+%E7%87%83%E6%B2%B9%E8%BD%A6%E5%87%BA%E5%B1%80&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "国家免费“健身课”来了",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E5%85%8D%E8%B4%B9%E2%80%9C%E5%81%A5%E8%BA%AB%E8%AF%BE%E2%80%9D%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "安理会紧急会议 “四常”一致反对",
+      "url": "https://www.baidu.com/s?wd=%E5%AE%89%E7%90%86%E4%BC%9A%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE+%E2%80%9C%E5%9B%9B%E5%B8%B8%E2%80%9D%E4%B8%80%E8%87%B4%E5%8F%8D%E5%AF%B9&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
       "title": "激发“进”的动能",
       "url": "https://www.baidu.com/s?wd=%E6%BF%80%E5%8F%91%E2%80%9C%E8%BF%9B%E2%80%9D%E7%9A%84%E5%8A%A8%E8%83%BD&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "女子羽绒服穿了2年才知是鸡毛",
-      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%A9%BF%E4%BA%862%E5%B9%B4%E6%89%8D%E7%9F%A5%E6%98%AF%E9%B8%A1%E6%AF%9B&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "中戏演员王大卫转行送外卖月入七八千",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E7%8E%8B%E5%A4%A7%E5%8D%AB%E8%BD%AC%E8%A1%8C%E9%80%81%E5%A4%96%E5%8D%96%E6%9C%88%E5%85%A5%E4%B8%83%E5%85%AB%E5%8D%83&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "普京同古巴国家主席通话",
-      "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E5%90%8C%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E9%80%9A%E8%AF%9D&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "因毛巾递晚 印度部长扇警卫耳光",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%A0%E6%AF%9B%E5%B7%BE%E9%80%92%E6%99%9A+%E5%8D%B0%E5%BA%A6%E9%83%A8%E9%95%BF%E6%89%87%E8%AD%A6%E5%8D%AB%E8%80%B3%E5%85%89&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
       "title": "热搜年度报告回望2026",
       "url": "https://www.baidu.com/s?wd=%E7%83%AD%E6%90%9C%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E5%9B%9E%E6%9C%9B2026&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "明星没活干 普通人为何不共情",
-      "url": "https://www.baidu.com/s?wd=%E6%98%8E%E6%98%9F%E6%B2%A1%E6%B4%BB%E5%B9%B2+%E6%99%AE%E9%80%9A%E4%BA%BA%E4%B8%BA%E4%BD%95%E4%B8%8D%E5%85%B1%E6%83%85&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "女子羽绒服穿了2年才知是鸡毛",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%A9%BF%E4%BA%862%E5%B9%B4%E6%89%8D%E7%9F%A5%E6%98%AF%E9%B8%A1%E6%AF%9B&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "鸿茅官方店铺恢复商品链接",
-      "url": "https://www.baidu.com/s?wd=%E9%B8%BF%E8%8C%85%E5%AE%98%E6%96%B9%E5%BA%97%E9%93%BA%E6%81%A2%E5%A4%8D%E5%95%86%E5%93%81%E9%93%BE%E6%8E%A5&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "公立医院护士年终奖10万 四川回应",
+      "url": "https://www.baidu.com/s?wd=%E5%85%AC%E7%AB%8B%E5%8C%BB%E9%99%A2%E6%8A%A4%E5%A3%AB%E5%B9%B4%E7%BB%88%E5%A5%9610%E4%B8%87+%E5%9B%9B%E5%B7%9D%E5%9B%9E%E5%BA%94&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "事关央企稳市 国资委重磅发声",
-      "url": "https://www.baidu.com/s?wd=%E4%BA%8B%E5%85%B3%E5%A4%AE%E4%BC%81%E7%A8%B3%E5%B8%82+%E5%9B%BD%E8%B5%84%E5%A7%94%E9%87%8D%E7%A3%85%E5%8F%91%E5%A3%B0&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "《当你老了》歌词将修改",
+      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%BD%93%E4%BD%A0%E8%80%81%E4%BA%86%E3%80%8B%E6%AD%8C%E8%AF%8D%E5%B0%86%E4%BF%AE%E6%94%B9&sa=fyb_news&rsv_dl=fyb_news"
     },
     {
-      "title": "古巴现存军事力量规模曝光",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E7%8E%B0%E5%AD%98%E5%86%9B%E4%BA%8B%E5%8A%9B%E9%87%8F%E8%A7%84%E6%A8%A1%E6%9B%9D%E5%85%89&sa=fyb_news&rsv_dl=fyb_news"
+      "title": "NBA重磅交易！浓眉哥被交易至勇士",
+      "url": "https://www.baidu.com/s?wd=NBA%E9%87%8D%E7%A3%85%E4%BA%A4%E6%98%93%EF%BC%81%E6%B5%93%E7%9C%89%E5%93%A5%E8%A2%AB%E4%BA%A4%E6%98%93%E8%87%B3%E5%8B%87%E5%A3%AB&sa=fyb_news&rsv_dl=fyb_news"
     }
   ],
   "bilibili": [
     {
-      "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本概念CG",
-      "url": "https://b23.tv/BV1wD2KzxEMY"
-    },
-    {
-      "title": "Молчание",
-      "url": "https://b23.tv/BV16J1fzYEg1"
+      "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
+      "url": "https://b23.tv/BV1gE1ZzLE8B"
     },
     {
       "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
       "url": "https://b23.tv/BV1QE1ZzLEP7"
     },
     {
-      "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
-      "url": "https://b23.tv/BV1gE1ZzLE8B"
-    },
-    {
-      "title": "利维坦：一场跨越十四年的深海重逢",
-      "url": "https://b23.tv/BV1vr25zeEBR"
-    },
-    {
-      "title": "2026,你会如何描述这一年？",
-      "url": "https://b23.tv/BV1cv1ZzeER8"
-    },
-    {
-      "title": "童年国漫大乱斗【年度动画巡礼】",
-      "url": "https://b23.tv/BV1Es1fzcEb7"
+      "title": "暖心小故事..",
+      "url": "https://b23.tv/BV1j9UUz3Ed2"
     },
     {
       "title": "洛圣都七星大佬完美复刻游戏里的神级操作",
       "url": "https://b23.tv/BV14b2pzyE9z"
     },
     {
-      "title": "灭霸，你无法回去，也没人会再叫你扎啤",
-      "url": "https://b23.tv/BV1Hh2EzoEXM"
+      "title": "个人原创志怪动画《成仙》开番了",
+      "url": "https://b23.tv/BV1je2WzcEtq"
     },
     {
-      "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
-      "url": "https://b23.tv/BV1b42FzmEsU"
+      "title": "2026,你会如何描述这一年？",
+      "url": "https://b23.tv/BV1cv1ZzeER8"
+    },
+    {
+      "title": "我是王八",
+      "url": "https://b23.tv/BV1DP2czHE3V"
+    },
+    {
+      "title": "童年国漫大乱斗【年度动画巡礼】",
+      "url": "https://b23.tv/BV1Es1fzcEb7"
+    },
+    {
+      "title": "影视飓风2026相机颁奖！",
+      "url": "https://b23.tv/BV1DG2NzaECJ"
+    },
+    {
+      "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
+      "url": "https://b23.tv/BV1Xt2PzYEwc"
     }
   ],
   "weibo": [
     {
-      "title": "长白头发可能是身体在保护你",
+      "title": "浓眉勇士",
       "url": "https://weibo.com/hot/undefined"
     },
     {
@@ -136,123 +136,131 @@
       "url": "https://weibo.com/hot/undefined"
     },
     {
-      "title": "稳岗扩容提质行动持续推进",
+      "title": "一组数据感知中国经济发展活力",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "上班的尽头是佛系摸鱼",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "文科生从月薪6k到年包35万",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "后会友期回门宴开始录制",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "我的年度美味清单",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "格林明年或重返勇士",
+      "url": "https://weibo.com/hot/undefined"
+    },
+    {
+      "title": "160只个股跌入1元区",
       "url": "https://weibo.com/hot/undefined"
     },
     {
       "title": "王天辰郭晓婷吻戏激烈",
       "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "发现AI的浓度越来越高了",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "杨超越一直聊八卦被限流",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "金晨路人缘",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "文王回应整容",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "腾势Z三款价格公布",
-      "url": "https://weibo.com/hot/undefined"
-    },
-    {
-      "title": "古巴问题或成中俄美关系新变量",
-      "url": "https://weibo.com/hot/undefined"
     }
   ],
   "toutiao": [
     {
-      "title": "2027年国补为啥没有了手机家电",
-      "url": "https://www.toutiao.com/trending/7724317641875324969/"
+      "title": "2027年燃油车退出国补",
+      "url": "https://www.toutiao.com/trending/7724179628587483155/"
     },
     {
-      "title": "多家央国企股价跌入1元区 国资委出手",
-      "url": "https://www.toutiao.com/trending/7724718075953548828/"
+      "title": "浓眉被交易至勇士",
+      "url": "https://www.toutiao.com/trending/7724860075382148644/"
     },
     {
       "title": "读懂中国外贸的两个超级角色",
       "url": "https://www.toutiao.com/trending/7724484427295916073/"
     },
     {
-      "title": "古巴现存军事力量规模曝光",
-      "url": "https://www.toutiao.com/trending/7724155712142114859/"
+      "title": "2027年燃油车还得降价吗",
+      "url": "https://www.toutiao.com/trending/7724760019333303842/"
     },
     {
-      "title": "劳尔·卡斯特罗：宁愿死也不愿被活捉",
-      "url": "https://www.toutiao.com/trending/7723949502293377043/"
+      "title": "谭秦东曾说当年是被校友举报",
+      "url": "https://www.toutiao.com/trending/7724614649311789098/"
     },
     {
-      "title": "人民日报评李乃文批一些演员不如AI",
-      "url": "https://www.toutiao.com/trending/7723626194390368319/"
+      "title": "美军会对古巴实施斩首行动吗",
+      "url": "https://www.toutiao.com/trending/7724772365124505128/"
+    },
+    {
+      "title": "勇士球员谈追梦被交易：心碎时刻",
+      "url": "https://www.toutiao.com/trending/7724818647356981810/"
+    },
+    {
+      "title": "3家A股公司提示退市风险",
+      "url": "https://www.toutiao.com/trending/7724719321884688934/"
+    },
+    {
+      "title": "美军空袭古巴想要得到什么结果",
+      "url": "https://www.toutiao.com/trending/7724717708662541887/"
     },
     {
       "title": "58岁女子每天练力量身材如少女",
       "url": "https://www.toutiao.com/trending/7724208578702164507/"
-    },
-    {
-      "title": "因毛巾递晚 印度部长扇警卫耳光",
-      "url": "https://www.toutiao.com/trending/7724487364990713892/"
-    },
-    {
-      "title": "赖清德炮轰特朗普是假把式还是真翻脸",
-      "url": "https://www.toutiao.com/trending/7724652436845249051/"
-    },
-    {
-      "title": "双腿出现这4个症状可能是心梗找上门",
-      "url": "https://www.toutiao.com/trending/7724440538082164772/"
     }
   ],
   "ithome": [
     {
-      "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
-      "url": "/1/049/438.htm"
+      "title": "格力推出家用冰箱十年免费包修服务：若发生非人为质量问题，官方免费上门维修",
+      "url": "/1/049/460.htm"
     },
     {
-      "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
-      "url": "/1/049/437.htm"
+      "title": "20 → 24 核：英特尔酷睿 Ultra 7 4850K 处理器性能较前代暴涨 32%",
+      "url": "/1/049/459.htm"
     },
     {
-      "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
-      "url": "/1/049/436.htm"
+      "title": "提前备货叠加需求疲软，华硕、宏碁、微星三大 PC 厂商库存合计同比激增 140%",
+      "url": "/1/049/458.htm"
     },
     {
-      "title": "比亚迪腾势 Z 官宣以量产规格登顶国内五大赛道，号称电动超跑时代“赛道新王”",
-      "url": "/1/049/434.htm"
+      "title": "5 分钟即可完成检测，三星 Galaxy Buds3 Pro/4 Pro 助听器功能在美上线",
+      "url": "/1/049/457.htm"
     },
     {
-      "title": "万志强谈魅族花 3000 万定制 4 英寸小方屏，称再不会有人为行业创新干这种“傻事”",
-      "url": "/1/049/433.htm"
+      "title": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
+      "url": "/1/049/456.htm"
     },
     {
-      "title": "发售仅一个多月，《GTA 6》Twitch 直播观众数已远落后于《GTA 5》",
-      "url": "/1/049/432.htm"
+      "title": "韩国个人信息泄露事件报告激增，今年前 11 个月已达 2025 年全年 3.4 倍",
+      "url": "/1/049/455.htm"
     },
     {
-      "title": "漫威《复仇者联盟 5：毁灭之日》密钥延期，延长上映至 2027 年 2 月 15 日",
-      "url": "/1/049/431.htm"
+      "title": "通用汽车新专利可预判车辆被盗抢风险，还能免费直送窃贼到警局",
+      "url": "/1/049/454.htm"
     },
     {
-      "title": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
-      "url": "/1/049/430.htm"
+      "title": "相册里找图总“迷路”？苹果 iOS 27.3 正测试 8 款高亮提示",
+      "url": "/1/049/453.htm"
     },
     {
-      "title": "字节跳动发布 SeedWorld 世界模型：支持 4D 场景构建、子弹时间及多视角生成",
-      "url": "/1/049/429.htm"
+      "title": "影石 Insta360 GO Ultra 口袋相机新增 Hello Kitty 白色光变联名版，1 月 5 日发售",
+      "url": "/1/049/452.htm"
     },
     {
-      "title": "蔚来 Banyan 榕 4.0.0 开启推送：更新超 40 项功能，世界模型 NWM 3.0 正式上车",
-      "url": "/1/049/428.htm"
+      "title": "摩托罗拉首款宽屏折叠手机 Razr Flex 27 偷跑：5000mAh 电池 + 165Hz 高刷屏",
+      "url": "/1/049/451.htm"
     }
   ],
   "github": [
+    {
+      "title": "morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "url": "https://github.com/morluto/rea"
+    },
+    {
+      "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills"
+    },
     {
       "title": "affaan-m/ECC: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC"
@@ -266,32 +274,24 @@
       "url": "https://github.com/multica-ai/andrej-karpathy-skills"
     },
     {
+      "title": "anthropics/skills: Public repository for Agent Skills",
+      "url": "https://github.com/anthropics/skills"
+    },
+    {
       "title": "ultraworkers/claw-code: An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "url": "https://github.com/ultraworkers/claw-code"
     },
     {
-      "title": "github/spec-kit: 💫 Toolkit to help you get started with SDD or any other process!",
-      "url": "https://github.com/github/spec-kit"
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     {
-      "title": "VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "url": "https://github.com/VoltAgent/awesome-design-md"
+      "title": "Graphify-Labs/graphify: Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "url": "https://github.com/Graphify-Labs/graphify"
     },
     {
-      "title": "earendil-works/pi: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "url": "https://github.com/earendil-works/pi"
-    },
-    {
-      "title": "Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "url": "https://github.com/Panniantong/Agent-Reach"
-    },
-    {
-      "title": "paperclipai/paperclip: The open-source app everyone uses to manage agents at work",
-      "url": "https://github.com/paperclipai/paperclip"
-    },
-    {
-      "title": "thedotmack/claude-mem: Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "url": "https://github.com/thedotmack/claude-mem"
+      "title": "anthropics/claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "url": "https://github.com/anthropics/claude-code"
     }
   ],
   "huggingface": [
